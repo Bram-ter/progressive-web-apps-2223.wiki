@@ -40,7 +40,7 @@ const CORE_ASSETS = [
 ]
 ```
 
-Ik ben begonnen met het speciferen van wat ik precies in wilde laden in mijn cache. Omdat ik leken mij de css, js fonts en assets het meest belangrijk en vergeet ook de `/offline` pagina niet. 
+Ik ben begonnen met het speciferen van wat ik precies in wilde laden in mijn cache. Omdat ik leken mij de css, js fonts en assets het meest belangrijk en daarbij ook de `/offline` pagina. 
 
 ```js
 // * Install * //
@@ -63,7 +63,7 @@ self.addEventListener('install', (event) => {
 });
 ```
 
-
+Dit is mijn installeer event. Bij het installeren van de service worker zorgt hij ervoor dat de `CORE_ASSETS` cecached worden en deze worden aangemaakt onder de cache met de naam die er in de `CACHE_NAME` staat gespecificeerd.
 
 ```js
 // * Activate * //
@@ -73,7 +73,7 @@ self.addEventListener("activate", (event) => {
 });
 ```
 
-
+Het active event word afgevuurd als de service worker word geïnstalleerd. Hierbij heb ik het simpel gehouden en heb ik met een console.log aangegeven dat hij is geactiveerd. Hierbij wacht de server worker totdat andere processen klaar zijn en dan neemt hij alles van de oude service worker over met clients.claim
 
 ```js
 // * Fetching * //
@@ -108,3 +108,7 @@ event.respondWith(
 
 });
 ```
+
+Het laatste deel van mijn service worker word afgevuurd als er een network request word gemaakt. Wat betekent dat als je van pagina/url veranderd hij gaat werken en in dit geval deze url teruggeeft. Ook opent hij de cache die we net hebben aangemaakt met de eerdere code. Als deze al bestaat geeft hij hem meteen terug, anders word er weer een fetch gedaan naar een nieuwere versie.
+
+Als de network request faalt daarintegen zorgt hij ervoor dat er een /offline pagina terug word gegeven.
