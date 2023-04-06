@@ -8,7 +8,7 @@ Het doel van deze opdracht was om mijn website gemaakt bij web app from scratch 
 
 ## Activity diagram
 
-Image
+![Activity Diagram](./img/activity-diagram.jpg)
 
 ## Critical rendering path
 
