@@ -111,4 +111,4 @@ event.respondWith(
 
 Het laatste deel van mijn service worker word afgevuurd als er een network request word gemaakt. Wat betekent dat als je van pagina/url veranderd hij gaat werken en in dit geval deze url teruggeeft. Ook opent hij de cache die we net hebben aangemaakt met de eerdere code. Als deze al bestaat geeft hij hem meteen terug, anders word er weer een fetch gedaan naar een nieuwere versie.
 
-Als de network request faalt daarintegen zorgt hij ervoor dat er een `/offline` pagina terug word gegeven.
+Als de network request faalt daarentegen zorgt hij ervoor dat er een `/offline` pagina terug word gegeven.
