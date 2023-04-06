@@ -23,3 +23,9 @@ In de derde week heb ik wat geschreven over het gebruik van gulp in mijn applica
 #### Pre-caching
 
 In lighthouse zag ik dat github het vrij moeilijk maakte om de pagina snel te laden omdat de fetchtijd nooit onder de 4 seconden kwam. Ik heb hiervoor gekeken of ik de blokken waar de content in kwam al kon prerenderen. Maar dit bleek vrij moeilijk omdat alle content uit dat blok uit  de api komt. Daar heb ik ervoor gekozen om on page load de pagina al te prerenderen. Hierdoor doet hij de fetch al op de homepagina en hoeft hij niet 4 seconden te laden als je naar de url toegaat wat wachten dus ontzettend vermindert.
+
+#### Kleine laadoptimalisaties
+
+Ik heb ook kleine optimalisaties toegevoegd zoals het toevoegen van `defer` bij mijn javascript bestanden zodat het uitvoeren van het script moet worden uitgesteld totdat de rest van de pagina is geladen.
+
+Ook heb ik ervoor gezorgd dat mijn font op een soort async manier word ingeladen met `font-display: swap` waardoor hij de fallback font eerst laat zien als het bron bestand van de font nog niet is geladen. 
