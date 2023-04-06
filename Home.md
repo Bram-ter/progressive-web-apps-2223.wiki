@@ -12,4 +12,12 @@ Image
 
 ## Critical rendering path
 
+Om de performance van mijn webapp te verbeteren heb ik ook aan het critical rendering path gewerkt. Hiervoor heb ik de volgende dingen gedaan:
 
+#### Gulp
+
+In de derde week heb ik wat geschreven over het gebruik van gulp in mijn applicatie. Hiermee heb ik mijn css en JavaScript geminified wat wil zeggen dat alle overbodige tekens, zoals spaties, opmaak- en commentaarcodes, uit de broncode worden verwijderd. En in mijn geval heb ik ook nog browser compatibility regels toegevoegd zoals bijvoorbeeld `-webkit`.
+
+#### Pre-caching
+
+In lighthouse zag ik dat github het vrij moeilijk maakte om de pagina snel te laden omdat de fetchtijd nooit onder de 4 seconden kwam. Ik heb hiervoor gekeken of ik de blokken waar de content in kwam al kon prerenderen. Maar dit bleek vrij moeilijk omdat alle content uit dat blok uit  de api komt. Daar heb ik ervoor gekozen om on page load de pagina al te prerenderen. Hierdoor doet hij de fetch al op de homepagina en hoeft hij niet 4 seconden te laden als je naar de url toegaat wat wachten dus ontzettend vermindert.
