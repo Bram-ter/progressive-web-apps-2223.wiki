@@ -29,3 +29,11 @@ In lighthouse zag ik dat github het vrij moeilijk maakte om de pagina snel te la
 Ik heb ook kleine optimalisaties toegevoegd zoals het toevoegen van `defer` bij mijn javascript bestanden zodat het uitvoeren van het script moet worden uitgesteld totdat de rest van de pagina is geladen.
 
 Ook heb ik ervoor gezorgd dat mijn font op een soort async manier word ingeladen met `font-display: swap` waardoor hij de fallback font eerst laat zien als het bron bestand van de font nog niet is geladen. 
+
+```css
+@font-face {
+  font-family: futura;
+  src: url(../fonts/Hema_Futura/FuturaHEMAProOT-Book.otf) format('opentype');
+  font-display: swap;
+}
+```
