@@ -10,6 +10,8 @@ Het doel van deze opdracht was om mijn website gemaakt bij web app from scratch 
 
 ![Activity Diagram](./img/activity-diagram.jpg)
 
+Ik heb ook een activity diagram waar ik de flow van mijn applicatie in uit heb gelegd. In week 2 ben ik dieper ingegaan op mijn code die ik heb geschreven voor mijn service worker en wat erbij kwam kijken, dit heb ik in korte stappen beschreven in de activity diagram.
+
 ## Critical rendering path
 
 Om de performance van mijn webapp te verbeteren heb ik ook aan het critical rendering path gewerkt. Hoewel de app herschrijven als een server-side appilcatie al helpt voor de critial render path heb ik de volgende dingen gedaan:
