@@ -4,7 +4,7 @@ Tijdens dit vak heb ik mij gefocused op het maken van een PWA. Ik heb hiervoor e
 
 ## Server side rendering
 
-Het doel van deze 
+Het doel van deze opdracht was om mijn website gemaakt bij web app from scratch (waar we vooral focusten op het client-side renderen) om te bouwen naar server-side applicatie. Hierbij zou een voordeel ook zijn dat de pagina dan offline ook zou kunnen werken doormiddel van een service worker en cache.  
 
 ## Activity diagram
 
@@ -12,7 +12,7 @@ Image
 
 ## Critical rendering path
 
-Om de performance van mijn webapp te verbeteren heb ik ook aan het critical rendering path gewerkt. Hiervoor heb ik de volgende dingen gedaan:
+Om de performance van mijn webapp te verbeteren heb ik ook aan het critical rendering path gewerkt. Hoewel de app herschrijven als een server-side appilcatie al helpt voor de critial render path heb ik de volgende dingen gedaan:
 
 #### Gulp
 
