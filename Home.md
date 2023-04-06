@@ -41,3 +41,12 @@ Ook heb ik ervoor gezorgd dat mijn font op een soort async manier word ingeladen
   font-display: swap;
 }
 ```
+
+#### Lighthouse
+
+Google lighthouse is een tool om te kijken hoe goed je browser scoort in performance, accessibility, performance en SEO. Ik heb deze test ook gedaan op de pagina waar ik mijn api calls inlaad. De performance was niet heel goed voor de optimalisaties omdat dingen zoals images en code te groot waren of the lang. Door de bovenstaande dingen te doen kreeg ik het volgende resultaat in mijn lighthouse:
+
+![Lighthouse](./img/lighthouse.png)
+
+
+
